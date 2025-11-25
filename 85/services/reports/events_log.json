@@ -1,0 +1,344 @@
+[
+  {
+    "wagon_number": "60163870",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73900,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "61468054",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74000,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62871918",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74000,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62856471",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73400,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63911002",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73900,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63944862",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74000,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63588727",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73400,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63383004",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63083547",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63940472",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63096960",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63700769",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "64190408",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68199553",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68186352",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76500,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68213677",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68186311",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68193218",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 75800,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68218148",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T18:40:56+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76000,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "61481958",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62778287",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62668231",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73700,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62925425",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62982087",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "62848411",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "63667232",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74600,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "64275688",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73800,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "64463656",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 73900,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "64441108",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "64102510",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 74200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68206143",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68218130",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76300,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68244607",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76000,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68175934",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68187004",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68246347",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76200,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68258060",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76100,
+    "source_file": "clean_data.json"
+  },
+  {
+    "wagon_number": "68199819",
+    "event_type": "REMOVED",
+    "event_timestamp": "2025-11-18T15:20:55+03:00",
+    "terminal": "GUT-2",
+    "cargo_type": "Концентрат угольный",
+    "cargo_weight": 76100,
+    "source_file": "clean_data.json"
+  }
+]

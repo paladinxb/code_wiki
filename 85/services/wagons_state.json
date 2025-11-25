@@ -1,0 +1,5525 @@
+{
+    "update_token": "2025-11-25T08:56:08.181528",
+    "wagons": [
+        {
+            "wag_number": "68039965",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212554",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:17",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68142413",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223830",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:40",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "63100416",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "62157656",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62475140",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171236",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:07",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "66034257",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68116227",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223816",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:30",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65840860",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62580840",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62100854",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ170919",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:00",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "63110001",
+            "filed_car_date": "24.11.2025 21:30:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68242833",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212014",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:07:15",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65554065",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62602446",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230588",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:05",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65055519",
+            "filed_car_date": "23.11.2025 04:50:43",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53595153",
+            "filed_car_date": "24.11.2025 10:33:04",
+            "DocDescription": "ЭЙ223182",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 22:03:05",
+            "StationName": "НОВОШАХТИНСКАЯ"
+        },
+        {
+            "wag_number": "63714802",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63678346",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223768",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:34",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62409867",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62433222",
+            "filed_car_date": "21.11.2025 02:58:32",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64730153",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61604963",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65349953",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171473",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:04",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62863824",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60429578",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ241613",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:26",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "65897381",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64647514",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64820244",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64959208",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62602453",
+            "filed_car_date": "24.11.2025 22:17:11",
+            "DocDescription": "ЭЙ241618",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:27",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "65531543",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226771",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:32",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68241827",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212606",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:02",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "61907135",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60625084",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62393566",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171193",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:14",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "65132334",
+            "filed_car_date": "24.11.2025 09:46:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64600430",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66088048",
+            "filed_car_date": "21.11.2025 02:58:42",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64727241",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66006883",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65938409",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66084823",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63911457",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63629802",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "63994016",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61819215",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53191169",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65972267",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65831836",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "ЭЙ215882",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:04:59",
+            "StationName": "МЕЖДУРЕЧЕНСК"
+        },
+        {
+            "wag_number": "68047711",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212525",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:00",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62732417",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64986235",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62969035",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63854731",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "64328289",
+            "filed_car_date": "23.11.2025 10:59:03",
+            "DocDescription": "ЭЙ211671",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:13:16",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "66039868",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65850729",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66137803",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65712531",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246733",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:51",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "62641824",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223728",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:23",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65216418",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66139122",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64993157",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68236967",
+            "filed_car_date": "24.11.2025 09:57:14",
+            "DocDescription": "ЭЙ171494",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:14",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "64491863",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63973408",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65405862",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65745630",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246837",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:59",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "66139114",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65500258",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64777253",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63014666",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65736241",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246813",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:56",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "66088113",
+            "filed_car_date": "21.11.2025 02:59:38",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62511654",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199817",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:30",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "68208487",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66056276",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63908925",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62455753",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62595939",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226764",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:30",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68214477",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64806284",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63950521",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63301709",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68225234",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212583",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:02",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62828884",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61259909",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65284101",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171353",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:02",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "61071213",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65498776",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61420089",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65815573",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68239342",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232303",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:08",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "63951040",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60809688",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66154188",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ225810",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:12",
+            "StationName": "ЧЕРКАСОВ КАМЕНЬ"
+        },
+        {
+            "wag_number": "68199447",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61998043",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ170865",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:12",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "65500639",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62985429",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64872716",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226769",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:23",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68127018",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226777",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:42",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65098246",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68132224",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223826",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:26",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64630908",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64069313",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65068850",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64803950",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66033531",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213766",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:07:04",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "68233154",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ241624",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:25",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "64335649",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62822861",
+            "filed_car_date": "24.11.2025 09:46:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53056842",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230651",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:06",
+            "StationName": "НОВОШАХТИНСКАЯ"
+        },
+        {
+            "wag_number": "66033036",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62739065",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64442627",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62344502",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230575",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:08",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66148883",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66139056",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68123322",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226776",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:30",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66180373",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60557972",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ211649",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:13:16",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "68104371",
+            "filed_car_date": "23.11.2025 16:49:17",
+            "DocDescription": "ЭЙ133951",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "23.11.2025 18:10:57",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66067901",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61779682",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61824959",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ170798",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:04:59",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62705488",
+            "filed_car_date": "19.11.2025 15:36:00",
+            "DocDescription": "ЭИ851439",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "19.11.2025 18:10:08",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62836077",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68050574",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223802",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:35",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65717449",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246748",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:52",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "65835225",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63466668",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "62898432",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "65993305",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65825481",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66121732",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65034852",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63490726",
+            "filed_car_date": "25.11.2025 07:02:12",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65822132",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68271402",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232308",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:24",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68111954",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232292",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:13",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62369350",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ196762",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:08:22",
+            "StationName": "ЧЕРЕМХОВО"
+        },
+        {
+            "wag_number": "63216758",
+            "filed_car_date": "23.11.2025 07:21:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64422660",
+            "filed_car_date": "24.11.2025 21:30:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65475881",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63946248",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64702624",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65956633",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62472188",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65553802",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62930789",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ212452",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:11:10",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "54141544",
+            "filed_car_date": "23.11.2025 11:59:25",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62876701",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62297767",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53193736",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62203229",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61731055",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62766126",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62694427",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63613038",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171338",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:01",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "68114685",
+            "filed_car_date": "19.11.2025 15:36:00",
+            "DocDescription": "ЭИ851578",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "19.11.2025 18:10:17",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64752868",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60218633",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65985269",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ225798",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:12",
+            "StationName": "ЧЕРКАСОВ КАМЕНЬ"
+        },
+        {
+            "wag_number": "68294933",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171564",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:09",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62615018",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ199813",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:43",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "62741277",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68348929",
+            "filed_car_date": "24.11.2025 09:57:14",
+            "DocDescription": "ЭЙ171753",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:03",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62012224",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65353815",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63555585",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64572647",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64583008",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63510267",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63258529",
+            "filed_car_date": "24.11.2025 21:30:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63483663",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "64701915",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62391867",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ223733",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:23",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "63790570",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68223148",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64069412",
+            "filed_car_date": "23.11.2025 10:59:03",
+            "DocDescription": "ЭЙ211682",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:13:08",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "68196401",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64712946",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62450424",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64727829",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65547432",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213759",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:13",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "65999849",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65986127",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64837958",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62960810",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65934101",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "ЭЙ215911",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:04:55",
+            "StationName": "МЕЖДУРЕЧЕНСК"
+        },
+        {
+            "wag_number": "65964934",
+            "filed_car_date": "23.11.2025 02:37:02",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65602047",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68193903",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63650212",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63825236",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "65386856",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65009979",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63284533",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65890824",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64730021",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213712",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:00",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "60749280",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61261301",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ241615",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:29",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "61419867",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63139257",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62898077",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "52189198",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ227245",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:07:40",
+            "StationName": "БЕЛАЯ"
+        },
+        {
+            "wag_number": "64900343",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68208867",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64917404",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232291",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:10",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62294681",
+            "filed_car_date": "24.11.2025 21:30:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62573019",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65957672",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65972135",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66090176",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66100116",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68312214",
+            "filed_car_date": "24.11.2025 09:57:14",
+            "DocDescription": "ЭЙ171682",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:09",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "65160319",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ213724",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:05:58",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "66137647",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63960280",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64826647",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62322474",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226759",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:31",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64874563",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64779119",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62136353",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64509417",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62597448",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64928039",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64576168",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65527061",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62813779",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62639760",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ212439",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:11:10",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62763859",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62514922",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65976565",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62180013",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63408983",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212466",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:03",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62998687",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62220553",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171105",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:06",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "66145830",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64273048",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "62456504",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61812475",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65718207",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246766",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:53",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "66157041",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65035750",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62409735",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63934764",
+            "filed_car_date": "21.11.2025 03:00:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66072703",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66117870",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63701601",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62995071",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61255105",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63033732",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65896946",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65405672",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65982225",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64744055",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63239081",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62116314",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199860",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:48",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "66151085",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66078726",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65466310",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66079666",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62394374",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199854",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:44",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "62428644",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230583",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:03",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65444432",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66011271",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66029521",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60901659",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199886",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:37",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65601387",
+            "filed_car_date": "22.11.2025 12:27:02",
+            "DocDescription": "ЭЙ209915",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:13:12",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "64746233",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66128935",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66129057",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62509344",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223709",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:20",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "60265451",
+            "filed_car_date": "24.11.2025 08:44:34",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61505921",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230572",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:01",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65998023",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60326386",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199895",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:29",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65957540",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68071729",
+            "filed_car_date": "23.11.2025 16:49:17",
+            "DocDescription": "ЭЙ133948",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "23.11.2025 18:10:57",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62101050",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ170940",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:02",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "66137365",
+            "filed_car_date": "24.11.2025 08:16:51",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61703989",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ199865",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:37",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "66034653",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62166079",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63125884",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "60620929",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64045826",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65992935",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62291851",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ199862",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:25",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "64727076",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65553786",
+            "filed_car_date": "23.11.2025 10:42:21",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68267947",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65860215",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64913536",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62635834",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212433",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:01",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62862131",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62397013",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199855",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:43",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "64640758",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62443130",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199839",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:23",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65934275",
+            "filed_car_date": "24.11.2025 08:44:34",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62543657",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199820",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:46",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65985913",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64768906",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60968617",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226748",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:32",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "54295381",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ227176",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:33",
+            "StationName": "НОВОШАХТИНСКАЯ"
+        },
+        {
+            "wag_number": "66157330",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62487525",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66063173",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66082025",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213743",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:05:59",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "64782253",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65989550",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66153438",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66055229",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63047823",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66110172",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61429049",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63709018",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212485",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:15",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66145335",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65816761",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66011438",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68239151",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212584",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:18",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66110578",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213742",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:07",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "64792971",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65508905",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212543",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:06",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68033257",
+            "filed_car_date": "19.11.2025 15:36:00",
+            "DocDescription": "ЭИ851540",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "19.11.2025 18:10:07",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "61569000",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64752363",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65936817",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213744",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:54",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "63639280",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65673352",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63467476",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ230081",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:49",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "65834947",
+            "filed_car_date": "24.11.2025 08:44:34",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63739676",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63112809",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "62847470",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64920036",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68127489",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226778",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:31",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65934788",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62287727",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60499068",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226745",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:29",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66096132",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64149313",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "59074542",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62386875",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171182",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:03",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "64740954",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64934045",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64575483",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68354554",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171798",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:04",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "63764336",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68073923",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212555",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:03",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65556516",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62160676",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226753",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:29",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64242704",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65611212",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63405617",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226762",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:34",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65967135",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62962253",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65963506",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66144643",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64837834",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60859113",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ199870",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:48",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "63765226",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64958325",
+            "filed_car_date": "24.11.2025 08:16:51",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65745861",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246879",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:45:02",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "63721419",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62699004",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223753",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:26",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62871439",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63959423",
+            "filed_car_date": "16.11.2025 09:04:31",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64578677",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68356443",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226781",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:24",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65009870",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62864160",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62529383",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63234926",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63044317",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62379342",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66045931",
+            "filed_car_date": "23.11.2025 02:37:02",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64740301",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65718371",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246792",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:55",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "63307011",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ240747",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:25",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "63702260",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60197548",
+            "filed_car_date": "25.11.2025 07:02:12",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64402175",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62621842",
+            "filed_car_date": "23.11.2025 07:21:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62385349",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "ЭЙ215837",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:04:52",
+            "StationName": "МЕЖДУРЕЧЕНСК"
+        },
+        {
+            "wag_number": "64318322",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66034422",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68086370",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232285",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:12",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62506613",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230586",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:04",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "61917761",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199863",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:24",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "64898737",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63124549",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "65958407",
+            "filed_car_date": "24.11.2025 08:44:34",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64579907",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68296474",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "ЭЙ203714",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 16:05:02",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "63304877",
+            "filed_car_date": "25.11.2025 07:02:12",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62161807",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68146844",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223846",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:28",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "63712319",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223771",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:24",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66016973",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63756431",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230607",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:00",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "60909066",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ199866",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:26",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "66088402",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68221076",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212578",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:13",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "63708572",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226763",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:31",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68264373",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212027",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:58",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65961708",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66154220",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66053307",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61712782",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ199880",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:35",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "62995386",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65155921",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63089312",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63160618",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64993967",
+            "filed_car_date": "23.11.2025 02:37:02",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65386914",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61734117",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ199883",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:26",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "64928203",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ225797",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:05:53",
+            "StationName": "ЧЕРКАСОВ КАМЕНЬ"
+        },
+        {
+            "wag_number": "62167036",
+            "filed_car_date": "24.11.2025 09:57:14",
+            "DocDescription": "ЭЙ171072",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:01",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62569009",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ199802",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:46",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "64983927",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62622543",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ241621",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:27",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "60692845",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62513973",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68032648",
+            "filed_car_date": "23.11.2025 07:21:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65109381",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62941471",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62407457",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64428881",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223787",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:22",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64347040",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68313840",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212016",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:07:03",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64595051",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64701204",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65475006",
+            "filed_car_date": "23.11.2025 10:59:03",
+            "DocDescription": "ЭЙ211292",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:17",
+            "StationName": "КАМЫШТА"
+        },
+        {
+            "wag_number": "62793351",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63081749",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65639577",
+            "filed_car_date": "24.11.2025 08:44:34",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64834518",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68231885",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232293",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:12",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "53836169",
+            "filed_car_date": "23.11.2025 12:02:32",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64779085",
+            "filed_car_date": "23.11.2025 04:50:43",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68164128",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60518800",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62118732",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171035",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:06",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "68358233",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226783",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:25",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62463807",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62870910",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65767709",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62491865",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226755",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:32",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "66101247",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66154238",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64727373",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53564662",
+            "filed_car_date": "23.11.2025 11:59:25",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62449327",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ230335",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:06",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "64642960",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65467615",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62659958",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223727",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:22",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64206568",
+            "filed_car_date": "21.11.2025 03:00:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62854757",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226750",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:34",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65079535",
+            "filed_car_date": "24.11.2025 09:46:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64317357",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68266048",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63631014",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "64462856",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64895311",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232284",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:23",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "61255238",
+            "filed_car_date": "22.11.2025 22:15:14",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64744139",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68308451",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226780",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:33",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "60954229",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53192134",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64916166",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232287",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:07",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65080467",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62400056",
+            "filed_car_date": "23.11.2025 07:21:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68342906",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212031",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:58",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62693585",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65556052",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64909963",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226770",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:40",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64576150",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60731304",
+            "filed_car_date": "23.11.2025 07:21:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61636916",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61134680",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62855168",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62911649",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "55361786",
+            "filed_car_date": "13.11.2025 23:40:51",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62471453",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223716",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:22",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "63124804",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64364961",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62705108",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61640835",
+            "filed_car_date": "24.11.2025 01:54:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68312677",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62960034",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64125271",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "64872054",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "ЭЙ215848",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:04:53",
+            "StationName": "МЕЖДУРЕЧЕНСК"
+        },
+        {
+            "wag_number": "64391428",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63588883",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66080268",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64476005",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60632536",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223696",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:34",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65525164",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64733181",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62505615",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64824345",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65284283",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171376",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:02",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "60470044",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ229810",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:03",
+            "StationName": "БЕЛАЯ"
+        },
+        {
+            "wag_number": "63120885",
+            "filed_car_date": "23.11.2025 07:21:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68287028",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ226785",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:32",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68076538",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226774",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:42",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62391511",
+            "filed_car_date": "21.11.2025 18:24:44",
+            "DocDescription": "ЭЙ059828",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "22.11.2025 08:04:18",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68223106",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223851",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:29",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65318024",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171427",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:08",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62937313",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64873011",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232283",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:13",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "61905337",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62580253",
+            "filed_car_date": "23.11.2025 10:42:21",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64741622",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64069107",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64966203",
+            "filed_car_date": "24.11.2025 08:17:46",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64583479",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62938253",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64173842",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "64836752",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63578256",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64696123",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64941339",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68036680",
+            "filed_car_date": "24.11.2025 22:17:11",
+            "DocDescription": "ЭЙ226773",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:32",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65493389",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63502579",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64871320",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62102280",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65526873",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62658109",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65441404",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68100650",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232299",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:11",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62548664",
+            "filed_car_date": "23.11.2025 16:49:17",
+            "DocDescription": "ЭЙ133936",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "23.11.2025 18:10:57",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65745812",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246859",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:45:00",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "54999792",
+            "filed_car_date": "24.11.2025 10:53:01",
+            "DocDescription": "ЭЙ174624",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 10:05:26",
+            "StationName": "НОВОШАХТИНСКАЯ"
+        },
+        {
+            "wag_number": "68176031",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68093046",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232289",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:23",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62689435",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ213711",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:06",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "62470448",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64836141",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62657168",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68145374",
+            "filed_car_date": "19.11.2025 15:36:00",
+            "DocDescription": "ЭИ851588",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "19.11.2025 18:10:07",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68271618",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68312057",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64714660",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62978879",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65957151",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62456637",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66108960",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64090681",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62763651",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61495750",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ199882",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:51",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65609422",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63094122",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62391040",
+            "filed_car_date": "25.11.2025 05:35:49",
+            "DocDescription": "ЭЙ199856",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:47",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65438053",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ213716",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:12",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "65956641",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60273067",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "65455115",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62996715",
+            "filed_car_date": "23.11.2025 10:59:03",
+            "DocDescription": "ЭЙ211294",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:05:56",
+            "StationName": "КАМЫШТА"
+        },
+        {
+            "wag_number": "62579503",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68246248",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53832473",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230651",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:06",
+            "StationName": "НОВОШАХТИНСКАЯ"
+        },
+        {
+            "wag_number": "56185580",
+            "filed_car_date": "24.11.2025 22:19:38",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62692025",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60164944",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ170742",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:09",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62399670",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226761",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:30",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65665085",
+            "filed_car_date": "23.11.2025 10:59:03",
+            "DocDescription": "ЭЙ211321",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:05:57",
+            "StationName": "КАМЫШТА"
+        },
+        {
+            "wag_number": "65319014",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62729413",
+            "filed_car_date": "22.11.2025 22:14:44",
+            "DocDescription": "ЭЙ129585",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "23.11.2025 18:13:11",
+            "StationName": "БЕЛАЯ"
+        },
+        {
+            "wag_number": "62726476",
+            "filed_car_date": "24.11.2025 22:17:11",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61380283",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63098875",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "62252788",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171118",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:02",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "62435987",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64742075",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64619349",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68088376",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ232297",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:07",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68288703",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ223860",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:29",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64508237",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62973029",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64855869",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ223788",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:27",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68138833",
+            "filed_car_date": "24.11.2025 23:39:45",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64613011",
+            "filed_car_date": "21.11.2025 02:58:53",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64805336",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62651336",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "ЭЙ212446",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:14",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65601528",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62462973",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65056574",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64779739",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62707344",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64736929",
+            "filed_car_date": "24.11.2025 09:46:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62985148",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63014385",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62643655",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64831670",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212512",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:00",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64554363",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65843641",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61999546",
+            "filed_car_date": "24.11.2025 08:11:00",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63097984",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63392153",
+            "filed_car_date": "24.11.2025 22:17:11",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63271142",
+            "filed_car_date": "24.11.2025 21:30:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "54747977",
+            "filed_car_date": "23.11.2025 12:02:32",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68178458",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64707458",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64559669",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62603881",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63498646",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230601",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:06",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "52927522",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ230651",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 02:04:06",
+            "StationName": "НОВОШАХТИНСКАЯ"
+        },
+        {
+            "wag_number": "60842671",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63630586",
+            "filed_car_date": "24.11.2025 22:53:08",
+            "DocDescription": "ЭЙ241619",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 08:11:23",
+            "StationName": "НАХОДКА"
+        },
+        {
+            "wag_number": "62882030",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64789647",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60829348",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        },
+        {
+            "wag_number": "65528986",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65953713",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213770",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:07:09",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "63627434",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63702575",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64367741",
+            "filed_car_date": "23.11.2025 18:56:41",
+            "DocDescription": "ЭЙ211297",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:04",
+            "StationName": "КАМЫШТА"
+        },
+        {
+            "wag_number": "64961246",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68194745",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63905137",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63192710",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62699236",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62953724",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62456652",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62331822",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65739179",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ246829",
+            "DocState": "Согласование уведомления",
+            "Last_Date": "25.11.2025 08:44:58",
+            "StationName": "НАХОДКА (ЭКСП.)"
+        },
+        {
+            "wag_number": "61027934",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62529839",
+            "filed_car_date": "23.11.2025 23:01:17",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65066581",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64356710",
+            "filed_car_date": "24.11.2025 00:01:30",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64980568",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62490701",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65965733",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65965915",
+            "filed_car_date": "24.11.2025 09:46:18",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61458469",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64505357",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64910433",
+            "filed_car_date": "25.11.2025 05:37:04",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68114354",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226775",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:26",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "68120815",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212571",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:13",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64326820",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "53414116",
+            "filed_car_date": "23.11.2025 12:02:32",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63577407",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223763",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:39",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "64534910",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63861066",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "61901450",
+            "filed_car_date": "23.11.2025 23:46:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "52478765",
+            "filed_car_date": "23.11.2025 12:02:32",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68195262",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68036821",
+            "filed_car_date": "24.11.2025 21:53:40",
+            "DocDescription": "ЭЙ226784",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:43",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62447925",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68080753",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223797",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:28",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65645624",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62521612",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "68125723",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62117023",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64970288",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ212515",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:10:06",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62697206",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64862683",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226765",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:41",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "61995809",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ170855",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:00",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "63199764",
+            "filed_car_date": "24.11.2025 11:41:27",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "65445678",
+            "filed_car_date": "25.11.2025 00:05:40",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62461876",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64356868",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63199152",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64335433",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64729643",
+            "filed_car_date": "23.11.2025 00:32:54",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62157912",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171049",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:05",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "68280833",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171545",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:02",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "60654357",
+            "filed_car_date": "24.11.2025 16:38:47",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62627070",
+            "filed_car_date": "24.11.2025 22:15:20",
+            "DocDescription": "ЭЙ226758",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:30",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "65560229",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63612618",
+            "filed_car_date": "24.11.2025 09:56:09",
+            "DocDescription": "ЭЙ171329",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 08:05:06",
+            "StationName": "ЗАБОЙЩИК"
+        },
+        {
+            "wag_number": "63708283",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "ЭЙ223767",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:29",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62968714",
+            "filed_car_date": "25.11.2025 07:29:33",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "60184157",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64383656",
+            "filed_car_date": "24.11.2025 22:27:57",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62640727",
+            "filed_car_date": "24.11.2025 21:30:03",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62579818",
+            "filed_car_date": "24.11.2025 19:10:41",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62692157",
+            "filed_car_date": "24.11.2025 19:50:49",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "62674288",
+            "filed_car_date": "24.11.2025 01:53:07",
+            "DocDescription": "ЭЙ213773",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 18:06:58",
+            "StationName": "КРАВЧЕНКО"
+        },
+        {
+            "wag_number": "66152588",
+            "filed_car_date": "23.11.2025 22:56:16",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "64967722",
+            "filed_car_date": "24.11.2025 22:55:27",
+            "DocDescription": "ЭЙ223793",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 00:06:21",
+            "StationName": "ЗАОЗЕРНАЯ"
+        },
+        {
+            "wag_number": "62147269",
+            "filed_car_date": "24.11.2025 11:44:15",
+            "DocDescription": "ЭЙ199858",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "24.11.2025 14:07:35",
+            "StationName": "ЧЕЛУТАЙ"
+        },
+        {
+            "wag_number": "65027310",
+            "filed_car_date": "24.11.2025 22:56:35",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "66122912",
+            "filed_car_date": "25.11.2025 05:38:09",
+            "DocDescription": "Неоформленный вагон",
+            "DocState": null,
+            "Last_Date": null,
+            "StationName": null
+        },
+        {
+            "wag_number": "63127682",
+            "filed_car_date": "25.11.2025 03:42:23",
+            "DocDescription": "ЭЙ234346",
+            "DocState": "Накладная предъявлена",
+            "Last_Date": "25.11.2025 04:04:50",
+            "StationName": "УЛАК (РЗД)"
+        }
+    ]
+}
